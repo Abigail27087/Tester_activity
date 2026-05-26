@@ -4,7 +4,9 @@ TablaAlumnos.create({
     Nombre: "Panfilo",
     Calificacion: 5,
     Materia: "Matematicas"
-})
+}
+).then(() => console.log("Alumno creado"))
+.catch((error) => console.log("Error al crear el alumno", error))
 
 export const test = (() => console.log("Si se esta llamando al controlador "))
 
