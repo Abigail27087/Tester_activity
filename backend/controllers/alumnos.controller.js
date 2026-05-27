@@ -1,4 +1,4 @@
-import { tablaAlumnos } from "../models/alumnos.modell.js";
+import { tablaAlumnos } from "../models/alumnos.model.js"; //decia modell
 
 tablaAlumnos.create({
     alumno: "Jhosue",
@@ -21,7 +21,7 @@ tablaAlumnos.create({
 tablaAlumnos.create({
     alumno: "Maria",
     calificacion: 10,
-    materia: 67
+    materia: "Peyejo" //Antes tenia numero en vez de texto
 })
 
 export const test = () => console.log("Se está llamando al controlador correctamente")
