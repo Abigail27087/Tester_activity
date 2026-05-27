@@ -1,9 +1,9 @@
-import { Schema, model } from "mongoose";
+import { schema, Model } from "mongose";
 
 const esquemaAlumnos = new Schema({
     alumno: String,
-    calificacion: Number,
-    materia: String
+    calificacion: String,
+    materia: Number
 })
 
-export const tablaAlumnos = new model("tabla_alumnos_reprobados", esquemaAlumnos)
+export const tablaAlumnos = new model("tabla_alumnos_reprobados", esquema_Alumnos)
