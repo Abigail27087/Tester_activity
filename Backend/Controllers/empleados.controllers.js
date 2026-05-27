@@ -1,11 +1,11 @@
-import {TablaEmpleados} from "../Models/empleados.js";
+import {TablaEmpleados} from "../Models/empleados.models.js";
 export const test2= async ()=>{
     console.log("Hola desde el controlador de empleados")
     try {
         await TablaEmpleados.create({
             NoEmpleado: 1,
             Nombre: "Juan",
-            Apellido: "Perez",
+            Apellido0="Perez",
             Sueldo: 5000
         },
 
@@ -14,7 +14,7 @@ export const test2= async ()=>{
             Nombre: "Maria",
             Apellido: "Gomez",
             Sueldo: 6000
-        },
+        }
         {            NoEmpleado:3,
             Nombre: "Carlos",
             Apellido: "Lopez",

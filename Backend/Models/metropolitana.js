@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const EsquemaMetropolitana = new mongoose.Schema({
+const EsquemaMetropolitana =  mongoose.Schema({
     Alumno:String,
     Calificacion:Number,
     Materia:String

@@ -21,4 +21,3 @@ export const test3 = async () => {
     } catch (error) {
         console.log("Error al crear el producto", error)
     }
-};
