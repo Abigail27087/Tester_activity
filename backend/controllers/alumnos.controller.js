@@ -21,7 +21,7 @@ tablaAlumnos.create({
 tablaAlumnos.create({
     alumno: "Maria",
     calificacion: 10,
-    materia: "Peyejo" //Antes tenia numero en vez de texto
+    materia: "Ciencias"//Tenia un numero en vez de una cadena
 })
 
 export const test = () => console.log("Se está llamando al controlador correctamente")
